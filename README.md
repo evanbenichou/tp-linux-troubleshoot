@@ -16,7 +16,7 @@
 <!-- >>> issues-index >>> -->
 | ID | Titre | Module | Type | Severite | Statut |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| - | *Aucun ticket cree pour le moment (`./tp-cli new-issue`)* | - | - | - | - |
+| ISSUE-001 | [Liens symboliques casses et fichiers temporaires](issues/001-commandes-de-base-arborescence-liens-symboliques.md) | `M01-fs-links` | `incident` | `low` | `closed` |
 <!-- <<< issues-index <<< -->
 
 ## Bilan reflexif de l'equipe
