@@ -81,6 +81,9 @@ $ ls -l staging
 $ ./tp-cli check M01
 [PASS] M01 (1.5 pts)
 ```
+# Apres redemarrage de la VM, le 1er janvier 2027
+$ ./tp-cli check M01
+[PASS] M01 (1.5 pts)
 
 ## 6. Divulgation IA & References (Pandoc)
 
