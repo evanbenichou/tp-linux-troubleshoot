@@ -1,0 +1,11 @@
+{
+  "team_tag": "6f8699",
+  "team_seed_prefix": "6f869991c6f7a96a",
+  "team_port": 8650,
+  "collected_at_utc": "2027-01-01T20:43:18Z",
+  "deadline_paris": "2027-01-03 23:59:59",
+  "git_head": "2ddafe20cbf5282cd59d2bd8235be98b6ed27d00",
+  "issue_count": 3,
+  "check_summary": {"modules":{"M01":true,"M02":true,"M03":true,"M04":false,"M05":false,"M06":false,"M07":false,"M08":false,"M09":false},"passed":3,"checked":9,"score":7.5,"max":30.0},
+  "fingerprint_sha256": "07f45d0a0b0ed9ac2402fa9960d152a3404a6c04d91b7453861ae227a5bb1598"
+}

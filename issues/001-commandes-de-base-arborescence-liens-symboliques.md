@@ -80,11 +80,11 @@ $ ls -l staging
 -rw-r--r-- 1 root root 22 déc.  30 21:33 keep.conf
 $ ./tp-cli check M01
 [PASS] M01 (1.5 pts)
-```
+
 # Apres redemarrage de la VM, le 1er janvier 2027
 $ ./tp-cli check M01
 [PASS] M01 (1.5 pts)
-
+```
 ## 6. Divulgation IA & References (Pandoc)
 
 ### Usage de l'IA sur ce ticket

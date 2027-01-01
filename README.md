@@ -18,6 +18,7 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | ISSUE-001 | [Liens symboliques casses et fichiers temporaires](issues/001-commandes-de-base-arborescence-liens-symboliques.md) | `M01-fs-links` | `incident` | `low` | `closed` |
 | ISSUE-002 | [Classement des serveurs en erreur avec des pipes](issues/002-ligne-de-commande-avancee-pipes-variables-nested.md) | `M02-pipes-vars` | `automation` | `medium` | `closed` |
+| ISSUE-003 | [Processus runaway qui s'emballe](issues/003-gestion-des-processus-fuites-cpu-zombies.md) | `M03-processes` | `performance` | `medium` | `closed` |
 <!-- <<< issues-index <<< -->
 
 ## Bilan reflexif de l'equipe
